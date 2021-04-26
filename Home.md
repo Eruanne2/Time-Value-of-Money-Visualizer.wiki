@@ -1,4 +1,4 @@
-Welcome to the Time-Value-of-Money-Visualizer wiki!
+Welcome to the Time Value of Money Visualizer wiki!
 
 Check out the live link [here]() :)
 
