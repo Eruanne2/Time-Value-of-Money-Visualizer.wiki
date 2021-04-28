@@ -1,6 +1,6 @@
 Welcome to the Time Value of Money Visualizer wiki!
 
-Check out the live link [here]() 😊
+Check out the live link [here](https://eruanne2.github.io/Time-Value-of-Money-Visualizer/) 😊
 
 * [Background](https://github.com/Eruanne2/Time-Value-of-Money-Visualizer/wiki/Background)
 * [Functionality and MVPs](https://github.com/Eruanne2/Time-Value-of-Money-Visualizer/wiki/Functionality-and-MVPs)
